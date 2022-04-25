@@ -33,5 +33,5 @@ Terminado el trabajo en cuestión se procede a realizar **merge** desde el **pul
 
 Para finalizar, se elimina la rama de trabajo tanto local como remotamente y se realiza **pull** utilizando **git pull origin** para tener la última versión del respositorio.
 
-# **FIN**
+## **FIN**
 
