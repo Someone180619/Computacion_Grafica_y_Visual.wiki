@@ -31,7 +31,7 @@ Una vez enviado el o los **commits** mediante el **push** se procede a realizar 
 Terminado el trabajo en cuestión se procede a realizar **merge** desde el **pull request**
 > **OJO: SE DEBE ESTAR 100% SEGURO QUE NO QUEDAN CAMBIOS PENDIENTES POR REALIZAR**
 
-Para finalizar, se elimina la rama de trabajo tanto local como remotamente y se realiza **pull** utilizando **git pull origin [rama de trabajo actual]** para tener la última versión del respositorio.
+Para finalizar, se elimina la rama de trabajo tanto local como remotamente y se realiza **pull** utilizando **git pull origin main** para tener la última versión del respositorio.
 
 ### **FIN**
 
